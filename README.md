@@ -221,4 +221,6 @@ UReWaRD is by **Mohammed Taha**, supervised by **Bernhard Egger** at the Cogniti
 
 ## License
 
-This repository currently contains no license file. Consult the author about reuse terms. The upstream ReWaRD project's license and dataset terms should be checked separately.
+UReWaRD is licensed under the [MIT License](LICENSE). It builds on [ReWaRD](https://github.com/BennyCa/ReWaRD), which is also MIT-licensed; the upstream copyright notice is retained in `LICENSE`.
+
+Third-party components and any submodule repositories retain their own licenses. Dataset access and reuse are governed by the terms of the respective providers; this software license does not grant rights to externally supplied datasets.
