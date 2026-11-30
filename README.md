@@ -85,7 +85,7 @@ Model graph rendering also requires the Graphviz system executable (`dot`) on `P
 
 The full pretraining and downstream datasets and trained model checkpoints are not included. The small sample images and clustering artifacts under `LDL/` do not replace them.
 
-- **Retinal waves:** obtain [rwave-1024 from Zenodo](https://zenodo.org/records/7811859), as linked by the original ReWaRD project. The report describes 1,024 generative classes with 1,000 images each. Autoencoder and SimCLR pretraining do not use those class labels.
+- **Retinal waves:** obtain [rwave-1024 from Zenodo](https://doi.org/10.5281/zenodo.7811860), by Benjamin Cappell (2023), released under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). Cite the dataset record as well as ReWaRD and indicate changes to redistributed derived data. The report describes 1,024 generative classes with 1,000 images each. Autoencoder and SimCLR pretraining do not use those class labels.
 - **Data generation and preparation:** see the [upstream ReWaRD pipeline](https://github.com/BennyCa/ReWaRD#structure). Check that the prepared data matches the loaders below; downloading an archive alone does not configure UReWaRD.
 - **Downstream classification:** supply your own ImageNet1k subset in `ImageFolder` format, with corresponding `train/<class>/...` and `val/<class>/...` directories. Keep class names consistent between splits.
 - **Checkpoints:** train the relevant model or supply a compatible checkpoint. Checkpoint architecture, projection dimension, and class count must match the configuration. Upstream ReWaRD weights are not automatically interchangeable with UReWaRD weights.
@@ -208,19 +208,27 @@ This is research code with experiment-specific defaults. The report and current 
 
 ## Attribution and citation
 
-UReWaRD is by **Mohammed Taha**, supervised by **Bernhard Egger** at the Cognitive Computer Vision Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg. Please reference the [project report](report.pdf) when discussing these experiments and credit the original ReWaRD work when using its framework or datasets:
+UReWaRD is by **Mohammed Taha**, supervised by **Bernhard Egger** at the Cognitive Computer Vision Lab, Friedrich-Alexander-Universität Erlangen-Nürnberg. Cite the [project report](report.pdf) when discussing these experiments. GitHub citation metadata is available in [`CITATION.cff`](CITATION.cff); a checked bibliography, including all 13 report references, is in [`references.bib`](references.bib).
+
+See the [citation guide and report bibliography corrections](docs/CITATIONS.md) for SimCLR, LDL, autoencoder background, backbones, FractalDB code, and dataset references. Retain the [third-party software notices](THIRD_PARTY_NOTICES.md) when redistributing code.
+
+For the original ReWaRD work, use the final [PMLR proceedings entry](https://proceedings.mlr.press/v243/cappell24a.html). The workshop and preprint date to 2023; the proceedings publication is 2024:
 
 ```bibtex
-@inproceedings{cappell2023reward,
-  title = {ReWaRD: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development},
-  author = {Benjamin Cappell and Andreas Stoll and Williams Chukwudi Umah and Bernhard Egger},
-  year = {2023},
-  booktitle = {Proceedings of the Workshop on Unifying Representations in Neural Models (UniReps 2023) at NeurIPS 2023}
+@inproceedings{cappell2024reward,
+  title = {{ReWaRD}: Retinal Waves for Pre-Training Artificial Neural Networks Mimicking Real Prenatal Development},
+  author = {Cappell, Benjamin and Stoll, Andreas and Umah, Chukwudi Williams and Egger, Bernhard},
+  booktitle = {Proceedings of UniReps: the First Workshop on Unifying Representations in Neural Models},
+  series = {Proceedings of Machine Learning Research},
+  volume = {243},
+  pages = {76--86},
+  year = {2024},
+  url = {https://proceedings.mlr.press/v243/cappell24a.html}
 }
 ```
 
 ## License
 
-UReWaRD is licensed under the [MIT License](LICENSE). It builds on [ReWaRD](https://github.com/BennyCa/ReWaRD), which is also MIT-licensed; the upstream copyright notice is retained in `LICENSE`.
+Original UReWaRD contributions are licensed under the [MIT License](LICENSE). Inherited ReWaRD and FractalDB portions retain their MIT notices; torchvision-derived portions retain BSD 3-Clause terms. Full notices and their scope are recorded in [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md) and [`licenses/`](licenses/).
 
-Third-party components and any submodule repositories retain their own licenses. Dataset access and reuse are governed by the terms of the respective providers; this software license does not grant rights to externally supplied datasets.
+Dataset access and reuse follow the respective providers' terms. In particular, rwave-1024 and the committed derived sample images and clustering artifacts under `LDL/*/data/` are CC BY 4.0, credited to Benjamin Cappell for the source dataset and Mohammed Taha for processing. The software MIT license does not replace the data license or grant ImageNet distribution rights. See the third-party notices and adjacent data READMEs for details.

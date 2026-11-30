@@ -1,3 +1,7 @@
+# Derived from FractalDB-Pretrained-ResNet-PyTorch (also used by ReWaRD).
+# Copyright (c) 2020 National Institute of Advanced Industrial Science and Technology (AIST).
+# MIT license; see licenses/FractalDB-MIT.txt and THIRD_PARTY_NOTICES.md at the repository root.
+
 '''
 New for ResNeXt:
 1. Wider bottleneck
