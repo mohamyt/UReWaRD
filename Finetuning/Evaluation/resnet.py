@@ -1,3 +1,9 @@
+# Derived from FractalDB-Pretrained-ResNet-PyTorch (also used by ReWaRD).
+# Copyright (c) 2020 National Institute of Advanced Industrial Science and Technology (AIST).
+# MIT license; see licenses/FractalDB-MIT.txt and THIRD_PARTY_NOTICES.md at the repository root.
+# Includes torchvision-derived portions, Copyright (c) Soumith Chintala 2016.
+# Those portions retain BSD-3-Clause terms; see licenses/torchvision-BSD-3-Clause.txt.
+
 import torch.nn as nn
 import math
 import torch.utils.model_zoo as model_zoo

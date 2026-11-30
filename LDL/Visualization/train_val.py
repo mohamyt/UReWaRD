@@ -1,4 +1,7 @@
 # -*- coding: utf-8 -*-
+# Derived from FractalDB-Pretrained-ResNet-PyTorch (also used by ReWaRD).
+# Copyright (c) 2020 National Institute of Advanced Industrial Science and Technology (AIST).
+# MIT license; see licenses/FractalDB-MIT.txt and THIRD_PARTY_NOTICES.md at the repository root.
 """
 Created on Sat Aug 05 23:55:12 2018
 @author: Kazushige Okayasu, Hirokatsu Kataoka
