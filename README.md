@@ -99,6 +99,14 @@ The LMDB loaders expect these value formats:
 
 Do not pass the labeled LDL database to an unlabeled image loader. Every entry enumerated by these loaders must be an image record, without unrelated metadata entries.
 
+## Optical flow dataset and pretrained models
+
+The [Zenodo record for *Learning Optical Flow from Retinal Waves*](https://zenodo.org/records/24749338) accompanies the study *Learning Optical Flow from Retinal Waves*. The `images.zip` archive contains approximately 2 million frames (256 × 256 pixels) grouped into about 40,000 sequences of simulated wave activity in the developing retina. The `pretrain.zip` archive contains UFlow model checkpoints from different stages of self-supervised optical flow training on pairs of retinal-wave frames.
+
+For more information:
+
+Taha, M., Özer, M., German, A., & Egger, B. (2026). *Learning Optical Flow from Retinal Waves*. UniReps: 4th Edition of the Workshop on Unifying Representations in Neural Models.
+
 ## Running experiments
 
 **Run each script from its own directory.** Imports such as `from args import conf` and relative `data/` and `imgs/` paths depend on the working directory. The commands below start at the repository root and assume you have first edited the listed configuration files.
